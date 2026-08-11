@@ -1,0 +1,19 @@
+{
+  "name": "@oel/openspec-store",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OEL artifact store: distributes pinned developer tooling into OEL projects",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "bin": {
+    "oel-store": "bin/oel-store.js"
+  },
+  "scripts": {
+    "install-artifact": "node bin/oel-store.js install"
+  },
+  "dependencies": {
+    "@fission-ai/openspec": "1.8.0"
+  }
+}

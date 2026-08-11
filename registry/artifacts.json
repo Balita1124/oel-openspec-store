@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "artifacts": {
+    "openspec": {
+      "kind": "npm-vendored-cli",
+      "package": "@fission-ai/openspec",
+      "version": "1.8.0",
+      "bin": "bin/openspec.js",
+      "description": "AI-native system for spec-driven development",
+      "homepage": "https://github.com/Fission-AI/OpenSpec",
+      "engines": {
+        "node": ">=20.19.0"
+      },
+      "install": {
+        "command": "init",
+        "args": ["--tools", "claude,agents", "--force", "--no-animation"]
+      },
+      "produces": [
+        "openspec/",
+        ".claude/commands/opsx/",
+        ".claude/skills/openspec-*/",
+        ".agents/skills/openspec-*/"
+      ]
+    }
+  },
+  "consumers": {
+    "oel-base-api": {
+      "path": "../oel-base-api",
+      "artifacts": ["openspec"]
+    },
+    "oel-ui": {
+      "path": "../oel-ui",
+      "artifacts": ["openspec"]
+    }
+  }
+}
